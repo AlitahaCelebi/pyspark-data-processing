@@ -1,0 +1,5 @@
+pyspark==3.4.1
+pandas==2.1.0
+numpy==1.25.2
+pyarrow==13.0.0
+delta-spark==2.4.0
